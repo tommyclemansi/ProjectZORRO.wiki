@@ -43,3 +43,5 @@ smaak: munt , vanille
 
 # Recept 3:
 100 gram gedroogde sojabonen
+
+evt eerst bakken in wok zonder olie, dan mixen
