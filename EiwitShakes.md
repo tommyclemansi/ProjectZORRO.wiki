@@ -8,6 +8,9 @@ plantaardige (meestal traag):soja, graanproducten, peulvruchten, noten, zaden/pi
 snelle(na loop): whey, melk, ei, soja
 trage: caseïne (kwark of yoghurt)
 
+groenten met veel eiwitten: waterkers, artisjok, asperges, bonen, broccoli, spinazie, spruiten , bloemkool, mais
+vooral bladgroenten en kolen: veldsla, paksoi, zoete aardappelen met schil
+peulvruchten: bruine bonen, kikkererwten, linzen, doperwten, kapucijners
 
 **eiwitshakes:**
 
